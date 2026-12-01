@@ -103,3 +103,10 @@ A Tier 1 SOC analyst can use this procedure to document the initial question, so
 The method draws on Cisco Networking Academy's *Data and Tools for Defense Analysts*, the retained Week 3 source-selection record, the Milestone 1 scope plan, and the supplied Week 4 training views reviewed on November 6, 2026. Those course materials inform the method; the public illustrative rows, tables, and procedure are original. Primary documentation links throughout this page were checked November 6, 2026.
 
 Keep raw course screenshots, learner scores, full private AI transcripts, credentials, and vendor assessment answers in the appropriate private submission. Public evidence should contain only sanitized methods, original illustrative examples, source credit, and accurately labeled verification results.
+
+## Related knowledge areas
+
+- [Connection Security - Network Evidence Review](../Connection-Security/Network-Evidence-Review.md), a companion reference for portfolio review.
+- [Organizational Security - Incident Triage and Escalation Playbook](../Organizational-Security/Incident-Triage-and-Escalation-Playbook.md).
+- [Cybersecurity Playbook index](../README.md).
+
