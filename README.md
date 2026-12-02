@@ -8,7 +8,7 @@ This collection documents my study of how computers connect, how systems are man
 
 | If you want to see… | Open this guide |
 |---|---|
-| **What training I have completed** | [Training and learning achievements](Credentials/README.md) — completed courses, learning badges, and course topics explained in everyday language. |
+| **What training I have completed** | [Training and learning achievements](Credentials/) — completed courses, learning badges, and course topics explained in everyday language. |
 | **How I approach security problems** | [Cybersecurity playbook](Cybersecurity-Playbook/README.md) — how I examine problems, record evidence, and explain findings. |
 | **How a security issue is assessed and passed to the right person** | [Incident Triage and Escalation Playbook](Cybersecurity-Playbook/Organizational-Security/Incident-Triage-and-Escalation-Playbook.md) — deciding what needs attention, preserving evidence, and preparing a clear handoff. |
 | **How technical information supports a decision** | [Data to Decision Playbook](Cybersecurity-Playbook/System-Security/Data-to-Decision-Playbook.md) — checking information and turning it into a supported recommendation. |
@@ -55,7 +55,7 @@ Python examples require Python 3. Read each program's instructions before runnin
 
 ## About this collection
 
-This is a learning portfolio. Training records and practical examples show the work described in their individual entries. Course completions, learning badges, and module achievements are identified on the [training page](Credentials/README.md).
+This is a learning portfolio. Training records and practical examples show the work described in their individual entries. Course completions, learning badges, and module achievements are identified on the [training page](Credentials/).
 
 The repository includes course-related material. No repository-wide license is currently included; check the ownership and usage terms of individual materials before reusing them.
 
