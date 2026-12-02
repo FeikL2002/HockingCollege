@@ -1,55 +1,63 @@
 # Hocking College | Cybersecurity & Networking Portfolio
 
-Coursework, reference notes, small programs, and lab documentation collected by **Lewis Joseph Feik** while studying cybersecurity and networking at Hocking College.
+Coursework, training records, small programs, and practical notes by **Lewis Joseph Feik**, a Cybersecurity & Network Systems student at Hocking College.
 
-The collection shows the foundations behind my software projects: understanding networks, working with Linux, interpreting security evidence, and explaining technical decisions. Materials are organized by subject and course week so visitors can follow a topic from notes to supporting artifacts.
+This collection documents my study of how computers connect, how systems are managed, and how security problems are investigated. Start with a guide below, or choose a subject further down the page. Each folder contains the notes, programs, or supporting files for that topic.
 
 ## Start here
 
-| Resource | What to explore |
+| If you want to see… | Open this guide |
 |---|---|
-| [Training and learning achievements](Credentials/README.md) | Completed Splunk courses, NetAcad module achievements, and TryHackMe and LabEx learning badges. |
-| [Cybersecurity playbook index](Cybersecurity-Playbook/README.md) | Browse System, Connection, and Organizational Security methods. |
-| [Incident Triage and Escalation Playbook](Cybersecurity-Playbook/Organizational-Security/Incident-Triage-and-Escalation-Playbook.md) | Evidence handling, competing explanations, decision/approval limits, and a reusable analyst handoff. |
-| [Data to Decision Playbook](Cybersecurity-Playbook/System-Security/Data-to-Decision-Playbook.md) | Selecting evidence, setting search scope, corroborating findings, and documenting analyst decisions with transparent AI verification. |
-| [Linux command reference](Linux/Commands/Helpful_Linux_Commands.md) | A practical command reference for working in a Linux environment. |
-| [Linux scripting notes](Linux/Scripts.md) | Shell scripting concepts and short examples for learning automation. |
-| [Python exercises](netacad-labs/) | Small Python programs covering introductory language concepts. |
-| [Network analysis](Network%20Analysis/) | Wireshark setup, protocol identification, traffic filtering, baselines, and anomaly-analysis coursework. |
+| **What training I have completed** | [Training and learning achievements](Credentials/README.md) — completed courses, learning badges, and course topics explained in everyday language. |
+| **How I approach security problems** | [Cybersecurity playbook](Cybersecurity-Playbook/README.md) — how I examine problems, record evidence, and explain findings. |
+| **How a security issue is assessed and passed to the right person** | [Incident Triage and Escalation Playbook](Cybersecurity-Playbook/Organizational-Security/Incident-Triage-and-Escalation-Playbook.md) — deciding what needs attention, preserving evidence, and preparing a clear handoff. |
+| **How technical information supports a decision** | [Data to Decision Playbook](Cybersecurity-Playbook/System-Security/Data-to-Decision-Playbook.md) — checking information and turning it into a supported recommendation. |
+| **Examples of Python programming** | [Python exercises](netacad-labs/) — short programs that practice introductory programming concepts. |
+| **How computers communicate** | [Network analysis](Network%20Analysis/) — exercises examining network traffic and looking for unusual activity. |
+| **Linux commands and automation** | [Command reference](Linux/Commands/Helpful_Linux_Commands.md) and [scripting notes](Linux/Scripts.md) — working with a computer through typed commands and small automation scripts. |
+
+A **playbook** is a written guide for working through a task. **Linux** is an operating system commonly used on servers and other computers. The examples here come from coursework and practice environments.
 
 ## Browse by subject
 
-| Area | Repository folder | Contents |
+| Subject | Folder | What it covers |
 |---|---|---|
-| Networking foundations | [Cisco I](Cisco%20I-Intro%20to%20Networks/) | Network components, Ethernet, cabling, switching, Packet Tracer, and Wireshark lab artifacts. |
-| Routing and switching | [Cisco II](Cisco%20II-Routing%20%26%20Switching/) | Routing/switching course material and an introductory AWS lab note. |
-| Hardware and operating systems | [Computer Hardware & OP System](Computer%20Hardware%20%26%20OP%20System/) | Components, RAM, storage, RAID, bench safety, and troubleshooting notes. |
-| Linux | [Linux](Linux/) | Commands, scripting examples, and resource links. |
-| Security awareness | [Security-Awareness](Security-Awareness/) | Breach case studies, personal security, malware, social engineering, and device-security coursework. |
-| Security study notes | [Security-Plus-Certification](Security-Plus-Certification/) | Study material on access management, cryptography, incident response, malware, and network security. |
-| Analyst documentation | [Cybersecurity-Playbook](Cybersecurity-Playbook/README.md) | A focused guide to evidence handling and defensible security decisions. |
-| Programming practice | [Treasure Hunt](Treasure%20Hunt/) and [netacad-labs](netacad-labs/) | A JavaScript project and introductory Python exercises. |
+| Connecting computers | [Cisco I](Cisco%20I-Intro%20to%20Networks/) | Network components, cables, local network connections, and practice exercises using network simulation and traffic-analysis tools. |
+| Moving information between networks | [Cisco II](Cisco%20II-Routing%20%26%20Switching/) | Routing and switching coursework, plus an introductory cloud-computing lab note. |
+| Computer hardware and operating systems | [Computer Hardware & OP System](Computer%20Hardware%20%26%20OP%20System/) | Computer components, memory, storage, safe handling, and troubleshooting. |
+| Linux | [Linux](Linux/) | Commands, scripts, and reference material for using and managing Linux systems. |
+| Everyday security awareness | [Security-Awareness](Security-Awareness/) | Security incidents, malware, misleading messages, personal security, and protecting devices. |
+| Security+ exam study | [Security-Plus-Certification](Security-Plus-Certification/) | Study notes on controlling access, protecting information, responding to incidents, and network security. This folder contains preparation material. |
+| Investigating and explaining security issues | [Cybersecurity-Playbook](Cybersecurity-Playbook/README.md) | Collecting evidence, checking explanations, and documenting decisions. |
+| Programming practice | [Treasure Hunt](Treasure%20Hunt/) and [Python exercises](netacad-labs/) | A JavaScript project and short Python programs. |
 
-## How to review the work
+## How to explore the work
 
-1. Open a subject folder, then choose a week or topic.
-2. Read the Markdown notes in GitHub; open the linked PDFs or images for supporting artifacts.
-3. Treat lab observations as records of the environment and date described in the individual artifact.
+1. Choose a guide or subject that interests you.
+2. Read the page in GitHub, then open its linked programs, documents, or images for more detail.
+3. Check the date and stated environment of a lab record when interpreting its results.
 
-To browse locally:
+Some materials are working notes, historical assignments, or early drafts. Individual project guides explain their purpose and requirements; older exercises may use older software versions.
+
+<details>
+<summary>Download the collection and run examples</summary>
+
+To copy the repository to your computer using Git:
 
 ```bash
 git clone https://github.com/FeikL2002/HockingCollege.git
 cd HockingCollege
 ```
 
-Python examples require Python 3. Review each file before running it; requirements and expected input vary by exercise. Networking labs may depend on the course's simulator or lab environment.
+Python examples require Python 3. Read each program's instructions before running it; inputs and requirements vary. Networking exercises may require the course's simulator or lab environment.
+
+</details>
 
 ## About this collection
 
-This is a learning portfolio. Some folders contain working notes, historical assignments, or placeholders, and individual materials may reflect older software versions. Read each document or screenshot alongside its stated task, environment, and date.
+This is a learning portfolio. Training records and practical examples show the work described in their individual entries. Course completions, learning badges, and module achievements are identified on the [training page](Credentials/README.md).
 
-The repository includes course-related material. No repository-wide license is currently included; consult the ownership and usage terms of individual materials before reusing them.
+The repository includes course-related material. No repository-wide license is currently included; check the ownership and usage terms of individual materials before reusing them.
 
 ## Related work
 
