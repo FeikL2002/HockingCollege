@@ -8,6 +8,7 @@ The collection shows the foundations behind my software projects: understanding 
 
 | Resource | What to explore |
 |---|---|
+| [Training and learning achievements](Credentials/README.md) | Completed Splunk courses, NetAcad module achievements, and TryHackMe and LabEx learning badges. |
 | [Cybersecurity playbook index](Cybersecurity-Playbook/README.md) | Browse System, Connection, and Organizational Security methods. |
 | [Incident Triage and Escalation Playbook](Cybersecurity-Playbook/Organizational-Security/Incident-Triage-and-Escalation-Playbook.md) | Evidence handling, competing explanations, decision/approval limits, and a reusable analyst handoff. |
 | [Data to Decision Playbook](Cybersecurity-Playbook/System-Security/Data-to-Decision-Playbook.md) | Selecting evidence, setting search scope, corroborating findings, and documenting analyst decisions with transparent AI verification. |
@@ -55,4 +56,3 @@ The repository includes course-related material. No repository-wide license is c
 - [Software and engineering projects](https://github.com/FeikL2002/Engineered-Solutions-self-made-)
 - [Web application security labs](https://github.com/FeikL2002/Web-App-Penetration-Testing)
 - [AmericanSites website projects](https://github.com/FeikL2002/AmericanSites.us)
-
