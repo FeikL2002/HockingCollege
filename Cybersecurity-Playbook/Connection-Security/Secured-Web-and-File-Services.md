@@ -5,7 +5,7 @@
 
 ## Non-technical summary
 
-[WRITE THIS YOURSELF: 3 or 4 plain sentences for a manager. What do the two servers provide, who can reach them, and how are they protected? No commands or unexplained acronyms.]
+We have set up and secured two cloud servers, one Linux (feik-linux) and one Windows (feik-windows), to host our internal web pages and shared team files. Both servers host our web pages and include dedicated storage for file sharing, structured so that staff can edit drafts in a Working folder while everyone else can safely view approved files like notice.txt in a read-only Published folder without accidentally changing them. To keep everything secure, access is locked down so that only my specific IP address can connect to the servers over the internet. Everything is also protected by two separate layers of firewall security: an outer cloud firewall (AWS security groups) that blocks unauthorized outside traffic before it ever reaches the servers, and an inner built-in firewall on each server acting as a second line of defense.
 
 ## Overview
 
