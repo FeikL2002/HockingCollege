@@ -29,11 +29,11 @@ Two AWS EC2 servers, one Amazon Linux running nginx and one Windows Server runni
 | Windows Defender Firewall | Page loads | Times out with the `M2 Block HTTP` rule | Loads after the rule is removed |
 | Published share | Read succeeds for both users | Write denied for both users | (intended result) |
 
-![Linux firewall: request fails while http is removed, then loads after reload](images/linux-firewall-denied-restored.png)
+![Linux firewall: request fails while http is removed, then loads after reload](linux-firewall-denied-restored.png)
 
-![Windows Defender Firewall: M2 Block HTTP inbound rule on port 80](images/windows-firewall-block-rule.png)
+![Windows Defender Firewall: M2 Block HTTP inbound rule on port 80](windows-firewall-block-rule.png)
 
-![Security group inbound rules limited to my /32 address (addresses and IDs removed)](images/linux-security-group-rules.png)
+![Security group inbound rules limited to my /32 address (addresses and IDs removed)](linux-security-group-rules.png)
 
 ## Explanation
 
